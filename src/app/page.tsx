@@ -165,7 +165,10 @@ export default function Home() {
       <Navbar />
 
       {/* ────────── HERO ────────── */}
-      <section className="hero-gradient grid-pattern relative min-h-[100vh] flex items-center justify-center px-6 pt-24 pb-32">
+      <section
+        className="grid-pattern relative min-h-[100vh] flex items-center justify-center px-6 pt-24 pb-32"
+        style={{ background: 'linear-gradient(135deg, #0b1f3a 0%, #102a4a 40%, #1e3a5f 70%, #0b1f3a 100%)' }}
+      >
         {/* Floating orbs */}
         <div className="pointer-events-none absolute inset-0 overflow-hidden">
           <div className="absolute -top-20 -right-20 h-96 w-96 rounded-full bg-blue-500/5 blur-3xl" />
@@ -175,9 +178,9 @@ export default function Home() {
 
         <div className="relative z-10 mx-auto max-w-4xl text-center">
           {/* Badge */}
-          <div className="animate-on-scroll mb-8 inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-2 backdrop-blur-sm">
+          <div className="animate-on-scroll mb-8 inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-4 py-2 backdrop-blur-sm">
             <span className="h-2 w-2 rounded-full bg-blue-400 animate-pulse" />
-            <span className="text-sm font-medium text-blue-200/90">
+            <span className="text-sm font-medium text-blue-200">
               AI-Powered Enterprise Solutions
             </span>
           </div>
@@ -190,7 +193,7 @@ export default function Home() {
           </h1>
 
           {/* Subtitle */}
-          <p className="animate-on-scroll stagger-2 mx-auto mt-8 max-w-2xl text-lg leading-relaxed text-blue-100/60 sm:text-xl">
+          <p className="animate-on-scroll stagger-2 mx-auto mt-8 max-w-2xl text-lg leading-relaxed text-blue-100 sm:text-xl">
             Enabling revenue growth, operational efficiency, and transparency
             through data-driven solutions.
           </p>
@@ -214,7 +217,7 @@ export default function Home() {
             </a>
             <a
               href="#cta"
-              className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/5 px-8 py-4 text-sm font-semibold text-white backdrop-blur-sm transition-all duration-300 hover:bg-white/10 hover:border-white/30"
+              className="inline-flex items-center gap-2 rounded-full border border-white/30 bg-white/10 px-8 py-4 text-sm font-semibold text-white backdrop-blur-sm transition-all duration-300 hover:bg-white/20 hover:border-white/40"
             >
               Get in Touch
             </a>
@@ -232,7 +235,7 @@ export default function Home() {
                 <div className="text-2xl font-bold text-white sm:text-3xl">
                   {stat.value}
                 </div>
-                <div className="mt-1 text-xs font-medium uppercase tracking-wider text-blue-200/40">
+                <div className="mt-1 text-xs font-medium uppercase tracking-wider text-blue-200/80">
                   {stat.label}
                 </div>
               </div>
@@ -242,7 +245,7 @@ export default function Home() {
 
         {/* Scroll indicator */}
         <div className="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce">
-          <svg className="h-6 w-6 text-white/30" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
+          <svg className="h-6 w-6 text-white/60" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
             <path strokeLinecap="round" strokeLinejoin="round" d="M19 14l-7 7m0 0l-7-7m7 7V3" />
           </svg>
         </div>
@@ -429,7 +432,10 @@ export default function Home() {
       </section>
 
       {/* ────────── FOOTER ────────── */}
-      <footer className="hero-gradient border-t border-white/5 py-16">
+      <footer
+        className="border-t border-white/10 py-16"
+        style={{ background: 'linear-gradient(135deg, #0b1f3a 0%, #102a4a 40%, #1e3a5f 70%, #0b1f3a 100%)' }}
+      >
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <div className="flex flex-col items-center justify-between gap-8 md:flex-row">
             {/* Logo */}
@@ -461,7 +467,7 @@ export default function Home() {
                   <a
                     key={item}
                     href={`#${item.toLowerCase().replace(" ", "")}`}
-                    className="text-sm text-white/40 transition-colors duration-200 hover:text-white/80"
+                    className="text-sm text-white/70 transition-colors duration-200 hover:text-white"
                   >
                     {item}
                   </a>
@@ -470,8 +476,8 @@ export default function Home() {
             </div>
           </div>
 
-          <div className="mt-12 border-t border-white/5 pt-8 text-center">
-            <p className="text-sm text-white/30">
+          <div className="mt-12 border-t border-white/10 pt-8 text-center">
+            <p className="text-sm text-white/60">
               &copy; 2026 Enterprise Intelligence Solutions. All rights reserved.
             </p>
           </div>

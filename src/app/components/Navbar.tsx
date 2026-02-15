@@ -69,7 +69,7 @@ export default function Navbar() {
               className={`nav-link rounded-lg px-4 py-2 text-sm font-medium transition-colors duration-300 ${
                 scrolled
                   ? "text-muted hover:text-primary hover:bg-surface"
-                  : "text-white/70 hover:text-white hover:bg-white/10"
+                  : "text-white/90 hover:text-white hover:bg-white/10"
               }`}
             >
               {item.label}
@@ -80,7 +80,7 @@ export default function Navbar() {
             className={`ml-4 rounded-full px-5 py-2.5 text-sm font-semibold transition-all duration-300 ${
               scrolled
                 ? "bg-primary text-white hover:bg-primary-light shadow-lg shadow-primary/20"
-                : "bg-white/10 text-white hover:bg-white/20 backdrop-blur-sm border border-white/20"
+                : "bg-white/15 text-white hover:bg-white/25 backdrop-blur-sm border border-white/30"
             }`}
           >
             Get Started
