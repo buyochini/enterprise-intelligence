@@ -2,12 +2,7 @@
 
 import { useState, useEffect } from "react";
 
-const navItems = [
-  { label: "Data Centre", href: "#datacentre" },
-  { label: "Analytics", href: "#analytics" },
-  { label: "Logistics", href: "#logistics" },
-  { label: "Trade", href: "#trade" },
-];
+import { navItems } from "../constants";
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
@@ -43,6 +38,7 @@ export default function Navbar() {
               viewBox="0 0 24 24"
               stroke="currentColor"
               strokeWidth={2}
+              aria-hidden="true"
             >
               <path
                 strokeLinecap="round"
@@ -90,11 +86,12 @@ export default function Navbar() {
         {/* Mobile Menu Button */}
         <button
           onClick={() => setMobileOpen(!mobileOpen)}
+          aria-label="Toggle menu"
           className={`md:hidden rounded-lg p-2 transition-colors ${
             scrolled ? "text-primary" : "text-white"
           }`}
         >
-          <svg className="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+          <svg className="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2} aria-hidden="true">
             {mobileOpen ? (
               <path strokeLinecap="round" strokeLinejoin="round" d="M6 18L18 6M6 6l12 12" />
             ) : (

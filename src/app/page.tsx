@@ -1,11 +1,15 @@
+"use client";
+
 import ScrollAnimator from "./components/ScrollAnimator";
 import Navbar from "./components/Navbar";
+import BackToTop from "./components/BackToTop";
+import { navItems } from "./constants";
 
 /* ──────────────────── ICON COMPONENTS ──────────────────── */
 
 function DataCentreIcon({ className }: { className?: string }) {
   return (
-    <svg className={className} fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
+    <svg className={className} aria-hidden="true" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
       <path strokeLinecap="round" strokeLinejoin="round" d="M5.25 14.25h13.5m-13.5 0a3 3 0 01-3-3m3 3a3 3 0 100 6h13.5a3 3 0 100-6m-16.5-3a3 3 0 013-3h13.5a3 3 0 013 3m-19.5 0a4.5 4.5 0 01.9-2.7L5.737 5.1a3.375 3.375 0 012.7-1.35h7.126c1.062 0 2.062.5 2.7 1.35l2.587 3.45a4.5 4.5 0 01.9 2.7m0 0a3 3 0 01-3 3m0 3h.008v.008h-.008v-.008zm0-6h.008v.008h-.008v-.008zm-3 6h.008v.008h-.008v-.008zm0-6h.008v.008h-.008v-.008z" />
     </svg>
   );
@@ -13,7 +17,7 @@ function DataCentreIcon({ className }: { className?: string }) {
 
 function AnalyticsIcon({ className }: { className?: string }) {
   return (
-    <svg className={className} fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
+    <svg className={className} aria-hidden="true" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
       <path strokeLinecap="round" strokeLinejoin="round" d="M3.75 3v11.25A2.25 2.25 0 006 16.5h2.25M3.75 3h-1.5m1.5 0h16.5m0 0h1.5m-1.5 0v11.25A2.25 2.25 0 0118 16.5h-2.25m-7.5 0h7.5m-7.5 0l-1 3m8.5-3l1 3m0 0l.5 1.5m-.5-1.5h-9.5m0 0l-.5 1.5M9 11.25v-5.5m3 5.5V8.75m3 2.5V10.5" />
     </svg>
   );
@@ -21,7 +25,7 @@ function AnalyticsIcon({ className }: { className?: string }) {
 
 function LogisticsIcon({ className }: { className?: string }) {
   return (
-    <svg className={className} fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
+    <svg className={className} aria-hidden="true" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
       <path strokeLinecap="round" strokeLinejoin="round" d="M8.25 18.75a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h6m-9 0H3.375a1.125 1.125 0 01-1.125-1.125V14.25m17.25 4.5a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h1.125c.621 0 1.129-.504 1.09-1.124a17.902 17.902 0 00-3.213-9.193 2.056 2.056 0 00-1.58-.86H14.25M16.5 18.75h-2.25m0-11.177v-.958c0-.568-.422-1.048-.987-1.106a48.554 48.554 0 00-10.026 0 1.106 1.106 0 00-.987 1.106v7.635m12-6.677v6.677m0 4.5v-4.5m0 0h-12" />
     </svg>
   );
@@ -29,24 +33,8 @@ function LogisticsIcon({ className }: { className?: string }) {
 
 function TradeIcon({ className }: { className?: string }) {
   return (
-    <svg className={className} fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
+    <svg className={className} aria-hidden="true" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
       <path strokeLinecap="round" strokeLinejoin="round" d="M12 21a9.004 9.004 0 008.716-6.747M12 21a9.004 9.004 0 01-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9S9.515 3 12 3m0 0a8.997 8.997 0 017.843 4.582M12 3a8.997 8.997 0 00-7.843 4.582m15.686 0A11.953 11.953 0 0112 10.5c-2.998 0-5.74-1.1-7.843-2.918m15.686 0A8.959 8.959 0 0121 12c0 .778-.099 1.533-.284 2.253m0 0A17.919 17.919 0 0112 16.5c-3.162 0-6.133-.815-8.716-2.247m0 0A9.015 9.015 0 013 12c0-1.605.42-3.113 1.157-4.418" />
-    </svg>
-  );
-}
-
-function CheckIcon({ className }: { className?: string }) {
-  return (
-    <svg className={className} fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-      <path strokeLinecap="round" strokeLinejoin="round" d="M9 12.75L11.25 15 15 9.75" />
-    </svg>
-  );
-}
-
-function CapabilityIcon({ className }: { className?: string }) {
-  return (
-    <svg className={className} fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-      <path strokeLinecap="round" strokeLinejoin="round" d="M11.42 15.17l-5.1-5.1m0 0L11.42 4.97m-5.1 5.1H20" />
     </svg>
   );
 }
@@ -163,6 +151,7 @@ export default function Home() {
     <>
       <ScrollAnimator />
       <Navbar />
+      <BackToTop />
 
       {/* ────────── HERO ────────── */}
       <section
@@ -207,6 +196,7 @@ export default function Home() {
               Explore Solutions
               <svg
                 className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1"
+                aria-hidden="true"
                 fill="none"
                 viewBox="0 0 24 24"
                 stroke="currentColor"
@@ -245,7 +235,7 @@ export default function Home() {
 
         {/* Scroll indicator */}
         <div className="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce">
-          <svg className="h-6 w-6 text-white/60" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
+          <svg className="h-6 w-6 text-white/60" aria-hidden="true" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
             <path strokeLinecap="round" strokeLinejoin="round" d="M19 14l-7 7m0 0l-7-7m7 7V3" />
           </svg>
         </div>
@@ -298,6 +288,7 @@ export default function Home() {
                     <div className={`rounded-xl p-2.5 ${section.iconBg}`}>
                       <svg
                         className={`h-5 w-5 ${section.iconColor}`}
+                        aria-hidden="true"
                         fill="none"
                         viewBox="0 0 24 24"
                         stroke="currentColor"
@@ -320,6 +311,7 @@ export default function Home() {
                         <div className={`mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full ${section.iconBg}`}>
                           <svg
                             className={`h-3.5 w-3.5 ${section.iconColor}`}
+                            aria-hidden="true"
                             fill="none"
                             viewBox="0 0 24 24"
                             stroke="currentColor"
@@ -342,6 +334,7 @@ export default function Home() {
                     <div className={`rounded-xl p-2.5 ${section.iconBg}`}>
                       <svg
                         className={`h-5 w-5 ${section.iconColor}`}
+                        aria-hidden="true"
                         fill="none"
                         viewBox="0 0 24 24"
                         stroke="currentColor"
@@ -364,6 +357,7 @@ export default function Home() {
                         <div className={`mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full ${section.iconBg}`}>
                           <svg
                             className={`h-3.5 w-3.5 ${section.iconColor}`}
+                            aria-hidden="true"
                             fill="none"
                             viewBox="0 0 24 24"
                             stroke="currentColor"
@@ -413,6 +407,7 @@ export default function Home() {
               Start a Conversation
               <svg
                 className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1"
+                aria-hidden="true"
                 fill="none"
                 viewBox="0 0 24 24"
                 stroke="currentColor"
@@ -443,6 +438,7 @@ export default function Home() {
               <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-white/10">
                 <svg
                   className="h-5 w-5 text-white"
+                  aria-hidden="true"
                   fill="none"
                   viewBox="0 0 24 24"
                   stroke="currentColor"
@@ -462,17 +458,15 @@ export default function Home() {
 
             {/* Nav */}
             <div className="flex flex-wrap items-center justify-center gap-x-8 gap-y-2">
-              {["Data Centre", "Analytics", "Logistics", "Trade"].map(
-                (item) => (
-                  <a
-                    key={item}
-                    href={`#${item.toLowerCase().replace(" ", "")}`}
-                    className="text-sm text-white/70 transition-colors duration-200 hover:text-white"
-                  >
-                    {item}
-                  </a>
-                )
-              )}
+              {navItems.map((item) => (
+                <a
+                  key={item.label}
+                  href={item.href}
+                  className="text-sm text-white/70 transition-colors duration-200 hover:text-white"
+                >
+                  {item.label}
+                </a>
+              ))}
             </div>
           </div>
 
