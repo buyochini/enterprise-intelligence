@@ -401,7 +401,7 @@ export default function Home() {
           </p>
           <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
             <a
-              href="mailto:contact@enterpriseiq.com"
+              href="mailto:contact@graphai.com"
               className="group inline-flex items-center gap-2 rounded-full bg-primary px-8 py-4 text-sm font-semibold text-white shadow-xl shadow-primary/20 transition-all duration-300 hover:shadow-2xl hover:shadow-primary/30 hover:-translate-y-0.5"
             >
               Start a Conversation
@@ -468,6 +468,19 @@ export default function Home() {
                 </a>
               ))}
             </div>
+          </div>
+
+          {/* Contact Numbers */}
+          <div className="mt-8 flex flex-wrap justify-center gap-4 text-sm text-white/70 sm:gap-8">
+            <a href="tel:+447780634777" className="transition-colors hover:text-white">
+              +44 778 063 4777
+            </a>
+            <a href="tel:+2348107887657" className="transition-colors hover:text-white">
+              +234 810 788 7657
+            </a>
+            <a href="tel:+447506365737" className="transition-colors hover:text-white">
+              +44 750 636 5737
+            </a>
           </div>
 
           <div className="mt-12 border-t border-white/10 pt-8 text-center">
